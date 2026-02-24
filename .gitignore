@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.log
+*.spec
+build/
+dist/
+.gemini/
+.agent/
+.vscode/
+*.xlsx
+*.json
+!configDS.json
